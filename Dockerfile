@@ -1,0 +1,1 @@
+From maven:latest
