@@ -12,7 +12,7 @@ node {
     
     stage ('编译打包') {
         print "${value}"
-        sh 'mvn -v'
+        sh 'mvn clean package'
     }
-
+    
 }
