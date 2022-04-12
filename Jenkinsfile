@@ -21,4 +21,9 @@ node {
         print "${value}"
         sh 'scp /root/.jenkins/workspace/test-p2/target/easy-springmvc-maven.war tomcat-server:/root/upload'
     }
+
+    stage ('运行最新服务') {
+        print "${value}"
+        sh 'ansible tomcat-server -m shell -a "nohup /opt/script/app.sh &"'
+    }
 }
