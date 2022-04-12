@@ -16,4 +16,9 @@ node {
         print "${value}"
         sh 'mvn clean package'
     }
+
+    stage ('发布到tomcat-server') {
+        print "${value}"
+        sh 'scp /root/.jenkins/workspace/test-p2/target/easy-springmvc-maven.war tomcat-server:/root/upload'
+    }
 }
