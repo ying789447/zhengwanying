@@ -11,5 +11,10 @@ node {
         print "${value}"
         sh 'mvn clean package'
     }
-    
+     
+    stage ('发布运行') {
+        print "${value}"
+        sh 'ansible-playbook /etc/ansible/scp_war.yaml'
+	sh 'ansible tomcat1 -m shell -a "nohup /opt/script/app-jenkins.sh &"'
+    }
 }
