@@ -12,10 +12,4 @@ node {
         sh 'mvn clean package'
     }
     
-#    stage ('scp发布到tomcat后端服务') {
-#        print '${values}'
-#        sh 'ansible-playbook /etc/ansible/jenknis_scp.yaml'
-#        // sh 'sleep 40'
-#        sh 'ansible java-server1 -m shell -a "nohup /opt/script/app-jenkins.sh &"'
-#    }
 }
