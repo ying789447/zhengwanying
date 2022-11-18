@@ -9,8 +9,8 @@
 </head>
 <body>
 <form action="login">
-	username：<input id="username" name="username" type="text"></input><br>
-	password：<input id="username" name="password" type="password"></input><br>
+	user：<input id="username" name="username" type="text"></input><br>
+	pass：<input id="username" name="password" type="password"></input><br>
 	<input type="submit" value="登录">
 </form>
 </body>
